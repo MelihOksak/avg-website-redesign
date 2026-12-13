@@ -4,6 +4,7 @@
 # highlighted on the Research page.
 
 # Group photo at the top of the People page (files in assets/media/, shown at 16:9).
+
 group_photo:
   src: group-photo.webp
   small: group-photo-800.webp
@@ -43,6 +44,8 @@ students:
       role: M.Sc. Student
     - name: Barış Cem Bakay
       role: Undergraduate Student
+    - name: Ahmet Mert Yazıcı
+      role: M.Sc. Student
 alumni:
   heading: Alumni
   members:
