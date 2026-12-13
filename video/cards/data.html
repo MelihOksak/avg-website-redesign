@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="card.css"><style>
+body { background: #f3f3f6; color: #1d1d22; }
+.l { position: absolute; left: 140px; top: 170px; width: 760px; }
+h2 { font-size: 92px; line-height: .95; letter-spacing: -.02em; margin: 0 0 40px; }
+h2 .line > span { animation-duration: .7s } h2 .d2 > span { animation-delay: .15s }
+pre { font: 400 23px/1.55 var(--mono); background: #1d1d22; color: #d8d8e0; padding: 30px 34px; border-radius: 6px; margin: 0; white-space: pre; overflow: hidden; }
+pre i { font-style: normal; color: #8d84ff } pre u { text-decoration: none; color: #7fd6a4 }
+.typing { display: inline-block; overflow: hidden; white-space: pre; vertical-align: top; animation: wipeX 2.2s .6s steps(40) both; }
+.r { position: absolute; right: 120px; top: 150px; width: 820px; display: grid; gap: 26px; }
+.r figure { margin: 0; display: grid; grid-template-columns: 300px 1fr; gap: 26px; align-items: center; opacity: 0; animation: fade .5s both; }
+.r figure:nth-child(1) { animation-delay: 1.4s } .r figure:nth-child(2) { animation-delay: 1.8s } .r figure:nth-child(3) { animation-delay: 2.2s }
+.r img { width: 300px; height: 230px; object-fit: cover; object-position: top; border-radius: 4px; box-shadow: 0 20px 50px rgba(0,0,0,.18); }
+.r b { display: block; font-size: 40px; letter-spacing: -.01em; }
+.r .mono { font-size: 18px; color: #71727c; }
+</style></head><body>
+<div class="l"><h2><span class="line"><span>One data file.</span></span><span class="line d2"><span>Three designs.</span></span></h2>
+<pre>- <i>title</i>: <u>"Track-On: Online Point Tracking"</u>
+  <i>authors</i>: [Görkay Aydemir, …, Fatma Güney]
+  <i>venue</i>: <u>ICLR 2025</u>
+<span class="typing">  <i>media</i>: {type: video, src: track-on.mp4}</span>
+<span class="typing" style="animation-delay:1.4s">  <i>topics</i>: [tracking]</span></pre></div>
+<div class="r">
+<figure><img src="a.png" alt=""><div><b>A · Faithful</b><span class="mono">one quiet column, one loop</span></div></figure>
+<figure><img src="b.png" alt=""><div><b>B · Media-forward</b><span class="mono">a wall of research loops</span></div></figure>
+<figure><img src="c.png" alt=""><div><b>C · Index</b><span class="mono">typographic index + preview</span></div></figure>
+</div></body></html>

@@ -1,0 +1,4 @@
+# Only the built site (dist/) is published. The admin tool, data/, research/ and
+# media originals stay on this machine. Deploy a fresh build with:  npm run deploy
+[build]
+  publish = "dist"

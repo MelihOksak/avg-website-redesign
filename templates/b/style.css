@@ -1,0 +1,27 @@
+/* Variant B — Media-forward: research loops are the dominant element. */
+.intro { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--s6); align-items: end; padding: var(--s7) 0 var(--s6); }
+.intro .stacked { font-size: clamp(40px, 6vw, 64px); }
+.intro-side .mission { max-width: 52ch; }
+.intro-side .link-row { margin-top: var(--s4); }
+
+.wall-wrap { max-width: 1440px; margin: 0 auto; padding-inline: clamp(8px, 2vw, 24px); }
+.wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, 1vw, 12px); }
+.tile-link { display: block; position: relative; color: inherit; font-weight: 400; }
+.tile-link:hover { text-decoration: none; }
+.tile-media { border-radius: 3px; }
+.tile-cap { display: flex; flex-direction: column; gap: 2px; padding: 8px 2px 10px; }
+.tile-title { font-weight: 600; color: var(--ink); }
+.tile-link:hover .tile-title, .tile-link:focus-visible .tile-title { text-decoration: underline; text-underline-offset: 2px; }
+
+.wall-wrap .more { margin-top: var(--s3); }
+
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s7) var(--s6); margin: var(--s4) 0 var(--s5); }
+.card .paper-title { font-size: 19px; margin-top: 4px; }
+.card .meta { margin-top: var(--s3); }
+
+@media (max-width: 900px) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; gap: var(--s4); padding-top: var(--s6); }
+  .cards { grid-template-columns: 1fr; gap: var(--s6); }
+}
+@media (max-width: 480px) { .wall { grid-template-columns: 1fr 1fr; } .tile-cap .meta { display: none; } }

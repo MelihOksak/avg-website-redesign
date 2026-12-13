@@ -1,0 +1,20 @@
+{
+  "name": "avg-ku-site-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial redesign demo of the Autonomous Vision Group (Ko\u00e7 University) website. Three variants built from shared data files.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/ensure-deps.mjs && node build.mjs && node serve.mjs",
+    "build": "node build.mjs",
+    "serve": "node serve.mjs",
+    "check": "node build.mjs && node scripts/check-inventory.mjs",
+    "media": "bash scripts/media.sh",
+    "shots": "node scripts/shots.mjs",
+    "admin": "node scripts/ensure-deps.mjs && node admin/server.mjs",
+    "deploy": "PUBLIC_BUILD=1 node build.mjs && node scripts/check-inventory.mjs && npx --yes netlify-cli deploy --no-build --dir dist --prod; node build.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

@@ -1,0 +1,337 @@
+# Publications — newest first. To add a paper, copy one block, paste it at the top
+# of the right year and edit the fields. Only `title`, `authors`, `venue` and `year`
+# are required. Everything else is optional.
+#
+#   section: main | workshop | preprint      (default: main)
+#   award:   short text, shown in the accent colour
+#   links:   ordered list of {label, url}
+#   media:   {type: video|image, src, poster, fit: cover|contain, alt}
+#            src/poster are paths relative to /assets/media/ (run `npm run media`).
+#            Omit `media` to show a gray "teaser goes here" placeholder.
+#   topics:  any of driving, depth3d, segmentation, tracking, prediction, flow
+#   short:   short name used in labels (optional)
+
+- id: counterfactual-reward
+  short: Counterfactual Reward
+  title: Counterfactual Reward Learning for Autonomous Driving
+  authors: [Eray Çakar, Shadi Hamdan, Jiazhi Yang, Tianyu Li, Hongyang Li, Fatma Güney]
+  venue: ACCV
+  year: 2026
+  topics: [driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2612.10382}]
+  media: {type: image, src: counterfactual-reward-fig.webp, fit: contain, alt: "Method figure: reward prediction from encoded driving frames, and filtering a dataset with the learned reward"}
+
+- id: verifier-tracking
+  short: Verifier Tracking
+  title: Real-World Point Tracking with Verifier-Guided Pseudo-Labeling
+  authors: [Görkay Aydemir, Fatma Güney, Weidi Xie]
+  venue: CVPR 2026
+  year: 2026
+  topics: [tracking]
+  links: [{label: Paper, url: https://arxiv.org/abs/2603.12217}]
+  media: {type: video, src: track-on-r.mp4, poster: track-on-r.webp, alt: "Downhill skateboarder on a road, covered by a grid of tracked points"}
+
+- id: track-on2
+  short: Track-On2
+  title: "Track-On2: Enhancing Online Point Tracking with Memory"
+  authors: [Görkay Aydemir, Weidi Xie, Fatma Güney]
+  venue: TPAMI 2026
+  year: 2026
+  topics: [tracking]
+  links: [{label: Paper, url: https://arxiv.org/abs/2509.19115}]
+  media: {type: video, src: track-on2.mp4, poster: track-on2.webp, alt: "BMX rider on a dirt track, with tracked points following the bike and rider"}
+
+- id: flowit
+  short: FlowIt
+  title: "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow"
+  authors: [Sadra Safadoust, Fabio Tosi, Matteo Poggi, Fatma Güney]
+  venue: Preprint
+  year: 2026
+  section: preprint
+  topics: [flow]
+  links: [{label: Paper, url: https://arxiv.org/abs/2603.28759}, {label: Project Page, url: https://kuis-ai.github.io/FlowIt/}]
+  media: {type: video, src: flowit.mp4, poster: flowit.webp, alt: Animated market scene (top) and the optical flow FlowIt predicts for it (bottom)}
+
+- id: warprf
+  short: WarpRF
+  title: "WarpRF: Multi-View Consistency for Training-Free Uncertainty Quantification and Applications in Radiance Fields"
+  authors: [Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi]
+  venue: WACV 2026
+  year: 2026
+  topics: [depth3d]
+  links: [{label: Paper, url: https://arxiv.org/abs/2506.22433}, {label: Project Page, url: https://kuis-ai.github.io/WarpRF/}]
+  media: {type: image, src: warprf.webp, alt: WarpRF qualitative result on the Barn scene}
+
+- id: risk-anticipation
+  short: Accident Anticipation
+  title: Progressive Risk Estimation for Accident Anticipation
+  authors: [Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney]
+  venue: NeurIPS 2026
+  year: 2026
+  topics: [driving, prediction]
+  links: [{label: Paper, url: https://arxiv.org/abs/2609.32811}]
+  media: {type: image, src: risk-anticipation-fig.webp, fit: contain, alt: "Overview figure: driving clips split into a safe zone and a critical zone, a video foundation model with accident, progress and preference heads"}
+
+- id: test-time-correction
+  short: Test-time Correction
+  title: "Test-time Correction: An Online 3D Detection System via Visual Prompting"
+  authors: [Hanxue Zhang, Zetong Yang, Yanan Sun, Li Chen, F. Xia, Fatma Güney, Hongyang Li]
+  venue: TPAMI 2025
+  year: 2025
+  topics: [driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2412.07768}]
+  media: {type: image, src: test-time-correction-fig.webp, fit: contain, alt: "Overall framework figure: a test-time-correction 3D detector with a visual-prompt buffer that fixes missed objects online"}
+
+- id: mapping-skeptic
+  short: Mapping like a Skeptic
+  title: "Mapping like a Skeptic: Probabilistic BEV Projection for Online HD Mapping"
+  authors: [Fatih Erdoğan, Merve Rabia Barın, Fatma Güney]
+  venue: BMVC 2025
+  year: 2025
+  topics: [driving, segmentation]
+  links: [{label: Paper, url: https://arxiv.org/abs/2508.21689}, {label: Code, url: https://github.com/Fatih-Erdogan/mapping-like-skeptic}]
+  media: {type: image, src: mapping-skeptic.webp, fit: contain, alt: "Figure: probabilistic projection of camera features to a bird’s-eye-view HD map"}
+
+- id: zero-shot-nas-stereo
+  short: Zero-Shot NAS Stereo
+  title: Zero-Shot Neural Architecture Search for Efficient Deep Stereo Matching
+  authors: [A. Mingozzi, Stefano Mattoccia, Matteo Poggi, Fatma Güney]
+  venue: ICIAP 2025
+  year: 2025
+  topics: [depth3d]
+
+- id: segment-level-obstacles
+  short: Segment-level Obstacles
+  title: Segment-Level Road Obstacle Detection Using Visual Foundation Model Priors and Likelihood Ratios
+  authors: [Youssef Shoeb, Nazir Nayal, Azarm Nowzad, Fatma Güney, Hanno Gottschalk]
+  venue: VISAPP 2025
+  year: 2025
+  topics: [segmentation, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2412.05707}]
+  media: {type: image, src: segment-level-obstacles-fig.webp, fit: contain, alt: "Method figure: image and prompt encoders, mask decoder and likelihood ratios for segment-level road obstacle detection"}
+
+- id: eta
+  short: ETA
+  title: "ETA: Efficiency through Thinking Ahead, A Dual Approach to Self-Driving with Large Models"
+  authors: [Shadi Hamdan, Chonghao Sima, Zetong Yang, Hongyang Li, Fatma Güney]
+  venue: ICCV 2025
+  year: 2025
+  topics: [driving]
+  links: [{label: Paper, url: https://www.arxiv.org/abs/2506.07725}, {label: Code, url: https://github.com/OpenDriveLab/ETA}]
+  media: {type: image, src: eta.webp, fit: contain, alt: "ETA overview diagram: a large model thinks ahead while a small model drives in real time"}
+
+- id: track-on
+  short: Track-On
+  title: "Track-On: Transformer-based Online Point Tracking with Memory"
+  authors: [Görkay Aydemir, Xiongyi Cai, Weidi Xie, Fatma Güney]
+  venue: ICLR 2025
+  year: 2025
+  topics: [tracking]
+  links: [{label: Paper, url: https://arxiv.org/abs/2501.18487}, {label: Project Page, url: https://kuis-ai.github.io/track_on/}, {label: Code, url: https://github.com/gorkaydemir/track_on}]
+  media: {type: video, src: track-on.mp4, poster: track-on.webp, alt: Aerial video of a car on a forest road with tracked points following it}
+
+- id: likelihood-ratio
+  short: Likelihood Ratio
+  title: A Likelihood Ratio-Based Approach to Segmenting Unknown Objects
+  authors: [Nazir Nayal, Youssef Shoeb, Fatma Güney]
+  venue: IJCV
+  year: 2025
+  topics: [segmentation]
+  links: [{label: Paper, url: https://arxiv.org/abs/2409.06424}, {label: Code, url: https://github.com/NazirNayal8/UEM-likelihood-ratio}]
+  media: {type: image, src: likelihood-ratio.webp, fit: contain, alt: Method overview figure for likelihood-ratio based unknown object segmentation}
+
+- id: carformer
+  short: CarFormer
+  title: "CarFormer: Self-Driving with Learned Object-Centric Representations"
+  authors: [Shadi Hamdan, Fatma Güney]
+  venue: ECCV 2024
+  year: 2024
+  topics: [driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2407.15843}, {label: Project Page, url: https://kuis-ai.github.io/CarFormer/}, {label: Code, url: https://github.com/Shamdan17/CarFormer}]
+  media: {type: image, src: carformer.webp, fit: contain, alt: "CarFormer overview: object-centric slots from a bird's-eye view feed a driving transformer"}
+
+- id: stereogs
+  short: StereoGS
+  title: Self-Evolving Depth-Supervised 3D Gaussian Splatting from Rendered Stereo Pairs
+  authors: [Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi]
+  venue: BMVC 2024
+  year: 2024
+  award: The best poster award 🏆
+  topics: [depth3d]
+  links: [{label: Paper, url: https://arxiv.org/pdf/2409.07456}, {label: Project Page, url: https://kuis-ai.github.io/StereoGS/}, {label: Code, url: https://github.com/sadrasafa/StereoGS/}]
+  media: {type: image, src: stereogs.webp, alt: Novel view of a courtyard rendered with depth-supervised 3D Gaussian Splatting}
+
+- id: o1o
+  short: O1O
+  title: "O1O: Grouping of Known Classes to Identify Unknown Objects as Odd-One-Out"
+  authors: [Mısra Yavuz, Fatma Güney]
+  venue: ACCV 2024
+  year: 2024
+  award: Oral, shortlisted for the best paper award
+  topics: [segmentation]
+  links: [{label: Paper, url: https://arxiv.org/abs/2410.07514}, {label: Project Page, url: https://kuis-ai.github.io/O1O/}, {label: Code, url: https://github.com/misraya/O1O}]
+  media: {type: image, src: o1o.webp, fit: contain, alt: "O1O teaser figure: known classes grouped so that unknown objects stand out as the odd one out"}
+
+- id: road-obstacles
+  short: OOD Road Obstacles
+  title: Have We Ever Encountered This Before? Retrieving Out-of-Distribution Road Obstacles from Driving Scenes
+  authors: [Youssef Shoeb, Robin Chan, Gesina Schwalbe, Azarm Nowzard, Fatma Güney, Hanno Gottschalk]
+  venue: WACV 2024
+  year: 2024
+  topics: [segmentation, driving]
+  links: [{label: Paper, url: https://ieeexplore.ieee.org/document/10483586}]
+  media: {type: image, src: road-obstacles-fig.webp, fit: contain, alt: "Overview figure: OoD road obstacle segmentation, tracking and text-based video retrieval"}
+
+- id: fomo-pt
+  short: FoMo Tracking
+  section: workshop
+  title: Can Visual Foundation Models Achieve Long-term Point Tracking?
+  authors: [Görkay Aydemir, Weidi Xie, Fatma Güney]
+  venue: ECCV 2024 Workshop (EVAL-FoMo)
+  year: 2024
+  topics: [tracking]
+  links: [{label: Paper, url: https://arxiv.org/abs/2408.13575}, {label: Project Page, url: https://kuis-ai.github.io/fomo_pt/}, {label: Code, url: https://github.com/gorkaydemir/fomo_point_tracking}]
+  media: {type: video, src: fomo-pt.mp4, poster: fomo-pt.webp, alt: DINOv2 correlation heat map following a point on a water-skier across frames}
+
+- id: robustbev
+  short: Robust BEV
+  section: workshop
+  title: Robust Bird's Eye View Segmentation by Adapting DINOv2
+  authors: [Merve Rabia Barın, Görkay Aydemir, Fatma Güney]
+  venue: ECCV 2024 Workshop (VCAD)
+  year: 2024
+  topics: [segmentation, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2409.10228}, {label: Code, url: https://github.com/mrabiabrn/robustbev}]
+  media: {type: image, src: robustbev.webp, fit: contain, alt: "Methodology figure: adapting DINOv2 features for bird's-eye-view segmentation"}
+
+- id: gnn-mot-ipu
+  short: GNN MOT on IPU
+  title: Optimizing GNN-Based Multiple Object Tracking on a Graphcore IPU
+  authors: [M. O. Acar, Fatma Güney, Didem Unat]
+  venue: ISC High Performance 2023
+  year: 2023
+  topics: [tracking]
+
+- id: solv
+  short: SOLV
+  title: Self-supervised Object-Centric Learning for Videos
+  authors: [Görkay Aydemir, Weidi Xie, Fatma Güney]
+  venue: NeurIPS 2023
+  year: 2023
+  topics: [segmentation]
+  links: [{label: Paper, url: https://arxiv.org/abs/2310.06907}, {label: Project Page, url: https://kuis-ai.github.io/solv/}, {label: Code, url: https://github.com/gorkaydemir/SOLV}]
+  media: {type: video, src: solv.mp4, poster: solv.webp, alt: Video of cats with each object discovered as a coloured segment}
+
+- id: adapt
+  short: ADAPT
+  title: "ADAPT: Efficient Multi-Agent Trajectory Prediction with Adaptation"
+  authors: [Görkay Aydemir, Adil Kaan Akan, Fatma Güney]
+  venue: ICCV 2023
+  year: 2023
+  topics: [prediction, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2307.14187}, {label: Project Page, url: https://kuis-ai.github.io/adapt/}, {label: Code, url: https://github.com/gorkaydemir/ADAPT}, {label: Poster, url: https://kuis-ai.github.io/adapt/resources/poster.pdf}]
+  media: {type: video, src: adapt.mp4, poster: adapt.webp, fit: contain, alt: Predicted future trajectories of many agents drawn on a lane map}
+
+- id: mod
+  short: Multi-Object Discovery
+  title: Multi-Object Discovery by Low-Dimensional Object Motion
+  authors: [Sadra Safadoust, Fatma Güney]
+  venue: ICCV 2023
+  year: 2023
+  topics: [segmentation, depth3d]
+  links: [{label: Paper, url: https://arxiv.org/abs/2307.08027}, {label: Project Page, url: https://kuis-ai.github.io/multi-object-segmentation/}, {label: Code, url: https://github.com/sadrasafa/multi-object-segmentation}, {label: Poster, url: https://kuis-ai.github.io/multi-object-segmentation/images/poster.png}]
+  media: {type: image, src: mod.webp, fit: contain, alt: "Method figure: segmenting multiple objects from low-dimensional motion and depth"}
+
+- id: rba
+  short: RbA
+  title: "RbA: Segmenting Unknown Regions Rejected by All"
+  authors: [Nazir Nayal, Mısra Yavuz, João F. Henriques, Fatma Güney]
+  venue: ICCV 2023
+  year: 2023
+  topics: [segmentation, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2211.14293}, {label: Project Page, url: https://kuis-ai.github.io/RbA/}, {label: Code, url: https://github.com/NazirNayal8/RbA}]
+  media: {type: video, src: rba.mp4, poster: rba.webp, alt: Road scene where the road is segmented and an unexpected piano is flagged as unknown}
+
+- id: stretchbev
+  short: StretchBEV
+  title: "StretchBEV: Stretching Future Instance Prediction Spatially and Temporally"
+  authors: [Adil Kaan Akan, Fatma Güney]
+  venue: ECCV 2022
+  year: 2022
+  topics: [prediction, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2203.13641}, {label: Project Page, url: https://kuis-ai.github.io/stretchbev/}, {label: Video, url: https://www.youtube.com/watch?v=2SiUNs6BMVk}, {label: Code, url: https://github.com/kaanakan/stretchbev}, {label: Poster, url: https://kuis-ai.github.io/stretchbev/data/docs/StretchBEV_poster.pdf}]
+  media: {type: video, src: stretchbev.mp4, poster: stretchbev.webp, fit: contain, alt: Six surround-view camera images above bird's-eye-view predictions of future vehicle positions}
+
+- id: depthpp
+  short: DepthP+P
+  title: "DepthP+P: Metric Accurate Monocular Depth Estimation using Planar and Parallax"
+  authors: [Sadra Safadoust, Fatma Güney]
+  venue: Journal of Soft Computing and Artificial Intelligence
+  year: 2023
+  topics: [depth3d]
+  links: [{label: Paper, url: https://arxiv.org/abs/2301.02092}]
+  media: {type: image, src: depthpp-fig.webp, fit: contain, alt: "Overview figure: homography between source and target frames, pose and depth networks producing a depth map"}
+
+- id: two-level
+  short: Two-Level VIS
+  section: preprint
+  title: Two-Level Temporal Relation Model for Online Video Instance Segmentation
+  authors: [Çağan Selim Çoban, Oğuzhan Keskin, Jordi Pont-Tuset, Fatma Güney]
+  venue: Preprint
+  year: 2022
+  topics: [segmentation]
+  links: [{label: Paper, url: https://arxiv.org/abs/2210.16795}]
+  media: {type: image, src: two-level-fig.webp, fit: contain, alt: "Overall framework figure: two consecutive frames related at two temporal levels for online video instance segmentation"}
+
+- id: ftgn
+  short: FTGN
+  section: preprint
+  title: Trajectory Forecasting on Temporal Graphs
+  authors: [Görkay Aydemir, Adil Kaan Akan, Fatma Güney]
+  venue: Preprint
+  year: 2022
+  topics: [prediction, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2207.00255}, {label: Project Page, url: https://kuis-ai.github.io/ftgn/}, {label: Code, url: https://github.com/gorkaydemir/FTGN}]
+  media: {type: video, src: ftgn.mp4, poster: ftgn.webp, fit: contain, alt: Plot of a forecast vehicle trajectory with the best prediction highlighted}
+
+- id: svp
+  short: Structure & Motion
+  section: preprint
+  title: Stochastic Video Prediction with Structure and Motion
+  authors: [Adil Kaan Akan, Sadra Safadoust, Fatma Güney]
+  venue: Preprint
+  year: 2022
+  topics: [prediction]
+  links: [{label: Paper, url: https://arxiv.org/abs/2203.10528}]
+  media: {type: image, src: svp-fig.webp, fit: contain, alt: "Overview figure: future frames predicted from depth (structure) and optical flow (motion) with a predicted mask"}
+
+- id: frustum-fusion
+  short: Frustum Fusion
+  title: "Frustum Fusion: Pseudo-LiDAR and LiDAR Fusion for 3D Detection"
+  authors: [Farzin Negahbani, Onur Berk Töre, Fatma Güney, Barış Akgün]
+  venue: Preprint
+  year: 2021
+  section: preprint
+  topics: [driving, depth3d]
+  links: [{label: Paper, url: https://arxiv.org/abs/2111.04780}]
+  media: {type: image, src: frustum-fusion-fig.webp, fit: contain, alt: "Overall framework figure: stereo pair to 2D detection and pseudo-LiDAR, fused with LiDAR for 3D detection"}
+
+- id: monodepthseg
+  short: MonoDepthSeg
+  title: Self-Supervised Monocular Scene Decomposition and Depth Estimation
+  authors: [Sadra Safadoust, Fatma Güney]
+  venue: 3DV 2021
+  year: 2021
+  topics: [depth3d, segmentation, driving]
+  links: [{label: Paper, url: https://arxiv.org/abs/2110.11275}, {label: Project Page, url: https://kuis-ai.github.io/monodepthseg/}, {label: Video, url: https://slideslive.com/38972173}, {label: Poster, url: https://kuis-ai.github.io/monodepthseg/resources/poster.png}]
+  media: {type: video, src: monodepthseg.mp4, poster: monodepthseg.webp, alt: Driving video with predicted scene decomposition and depth maps}
+
+- id: slamp
+  short: SLAMP
+  title: "SLAMP: Stochastic Latent Appearance and Motion Prediction"
+  authors: [Adil Kaan Akan, Erkut Erdem, Aykut Erdem, Fatma Güney]
+  venue: ICCV 2021
+  year: 2021
+  topics: [prediction]
+  links: [{label: Paper, url: https://openaccess.thecvf.com/content/ICCV2021/html/Akan_SLAMP_Stochastic_Latent_Appearance_and_Motion_Prediction_ICCV_2021_paper.html}, {label: Project Page, url: https://kuis-ai.github.io/slamp/}, {label: Video, url: https://www.youtube.com/watch?v=b49Sh5tIU5s}, {label: Code, url: https://github.com/kaanakan/slamp}, {label: Poster, url: https://kuis-ai.github.io/slamp/resources/poster.pdf}]
+  media: {type: video, src: slamp.mp4, poster: slamp.webp, alt: Predicted future frames of a city street next to optical flow and motion masks}

@@ -1,0 +1,52 @@
+# Site-wide text. Inline links use [text](url); bold uses **text**.
+
+name: Autonomous Vision Group
+short: AVG
+headline:
+  - Autonomous
+  - Vision
+  - Group
+affiliation: Dept. of Computer Engineering · KUIS AI Center · Koç University, Istanbul
+mission: We are {short} at Koç University, a small research group led by [Fatma Güney](people.html). We work on a broad range of topics at the intersection of computer vision and autonomous driving, with recent work on 3D Gaussian Splatting, point tracking, and end-to-end learning of autonomous driving.
+links:
+  - {label: Instagram, url: https://www.instagram.com/avg_ku/}
+  - {label: X, url: https://x.com/ftm_guney}
+  - {label: Email, url: mailto:fguney@ku.edu.tr}
+  - {label: Open positions, url: join.html}
+join_line: We’re always looking for enthusiastic students to join us. If interested, check [open positions](join.html). Feel free to reach out via [email](mailto:fguney@ku.edu.tr). For updates, follow [Fatma on X](https://x.com/ftm_guney) and [our group on Instagram](https://www.instagram.com/avg_ku/).
+hero:
+  type: video
+  src: hero-depth.mp4
+  poster: hero-depth.webp
+  caption: Self-supervised monocular depth, 3DV 2021
+  paper: monodepthseg
+  alt: Dash-cam video of a suburban road (top) and the depth map our model predicts from it (bottom), near objects in warm colours
+nav:
+  - {label: Research, href: research.html}
+  - {label: People, href: people.html}
+  - {label: News, href: news.html}
+  - {label: ENSURE, href: ensure.html}
+  - {label: Join us, href: join.html}
+  - {label: Teaching, href: teaching.html}
+contact:
+  email: fguney@ku.edu.tr
+  socials: [{label: X, url: https://x.com/ftm_guney}, {label: Twitter, url: https://twitter.com/ftm_guney}, {label: Instagram, url: https://www.instagram.com/avg_ku/}]
+positions:
+  intro: We are always looking for **highly motivated students** who are interested in computer vision problems related to autonomous driving.
+  expect: "We expect the applicants to have an academic background in Computer Science and related fields and specifically look for the following skills:"
+  skills: ["a good understanding of mathematical and algorithmic concepts in Computer Science,", "good programming skills and flexibility to learn new languages and concepts,", "good communication skills in English,", a keen interest in machine learning and computer vision problems and algorithms for the betterment of society.]
+  apply_heading: How to Apply
+  apply: For further information and applying, please send an email to [Fatma Güney](mailto:fguney@ku.edu.tr?Subject=ApplicationXXX) by attaching your CV, transcript, and a short text explaining **why** you want to work with us (max. a page).
+ensure:
+  title: ENSURE
+  kicker: ERC Starting Grant
+  announcement: I’m extremely honored to announce that I’ve received an ERC starting grant with my project ENSURE!
+  pi: Fatma Güney
+  host: Koç University
+  placeholders: [{label: Project summary, note: Official ENSURE abstract (as in the ERC grant agreement).}, {label: Duration & grant number, note: Start/end dates and the ERC grant agreement number.}, {label: Funding acknowledgement, note: Mandatory ERC/EU acknowledgement sentence and emblem.}, {label: Project publications, note: Which papers acknowledge ENSURE funding.}]
+hero_reel:
+  - {paper: flowit, src: reel-flowit-market.mp4, poster: reel-flowit-market.webp, caption: "Optical flow · FlowIt, 2026", alt: Animated market scene (top) and its predicted optical flow (bottom)}
+  - {paper: verifier-tracking, src: reel-track-on-r.mp4, poster: reel-track-on-r.webp, caption: Real-world point tracking · CVPR 2026, alt: Downhill skateboarder with dense tracked points}
+  - {paper: track-on2, src: reel-track-on2.mp4, poster: reel-track-on2.webp, caption: "Online point tracking · Track-On2, TPAMI 2026", alt: BMX rider with tracked points following the bike}
+  - {paper: flowit, src: reel-flowit-temple.mp4, poster: reel-flowit-temple.webp, caption: "Optical flow · FlowIt, 2026", alt: Animated temple scene (top) and its predicted optical flow (bottom)}
+  - {paper: monodepthseg, src: hero-depth.mp4, poster: hero-depth.webp, caption: Self-supervised monocular depth · 3DV 2021, alt: Dash-cam video of a suburban road (top) and its predicted depth map (bottom)}

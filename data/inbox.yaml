@@ -1,0 +1,293 @@
+# Import queue for the admin tool (npm run admin → Inbox).
+# Built from Fatma Güney's Google Scholar profile (scholar.google.com/citations?user=g3UitywAAAAJ),
+# read on 2026-12-12, minus everything already in publications.yaml. Each entry was enriched
+# with arXiv metadata where an arXiv version exists. Accepting an entry moves it into
+# publications.yaml; dismissing it keeps it here with status: dismissed so it is not re-suggested.
+#
+#   kind: new     -> a paper that is not on the site yet
+#   kind: update  -> a paper on the site whose venue/details changed on Scholar
+
+source: Google Scholar profile g3UitywAAAAJ, read 2026-12-12 (50 entries)
+items:
+  - kind: new
+    status: added
+    scholar:
+      title: Progressive Risk Estimation for Accident Anticipation
+      authors: S Hicsonmez, E Çakar, N Samet, F Güney
+      venue: arXiv preprint arXiv:2609.32811
+      year: 2026
+    note: "arXiv comment: Accepted to NeurIPS 2026."
+    suggested:
+      id: risk-anticipation
+      short: Accident Anticipation
+      title: Progressive Risk Estimation for Accident Anticipation
+      authors: [Samet Hicsonmez, Eray Çakar, Nermin Samet, Fatma Güney]
+      venue: NeurIPS 2026
+      year: 2026
+      topics: [driving, prediction]
+      links: [{label: Paper, url: https://arxiv.org/abs/2609.32811}]
+    added_as: risk-anticipation
+  - kind: new
+    status: added
+    scholar:
+      title: Counterfactual Reward Learning for Autonomous Driving
+      authors: E Çakar, S Hamdan, J Yang, T Li, H Li, F Güney
+      venue: Proceedings of the Asian Conference on Computer Vision, 85-102
+      year: 2026
+    note: Scholar lists ACCV proceedings dated 2026; confirm the ACCV edition (2025 conference?).
+    suggested:
+      id: counterfactual-reward
+      short: Counterfactual Reward
+      title: Counterfactual Reward Learning for Autonomous Driving
+      authors: [Eray Çakar, Shadi Hamdan, Jiazhi Yang, Tianyu Li, Hongyang Li, Fatma Güney]
+      venue: ACCV
+      year: 2026
+      topics: [driving]
+      links: [{label: Paper, url: https://arxiv.org/abs/2612.10382}]
+    added_as: counterfactual-reward
+  - kind: new
+    status: added
+    scholar:
+      title: Real-World Point Tracking with Verifier-Guided Pseudo-Labeling
+      authors: G Aydemir, F Güney, W Xie
+      venue: arXiv preprint arXiv:2603.12217
+      year: 2026
+    note: "arXiv comment: CVPR 2026."
+    suggested:
+      id: verifier-tracking
+      short: Verifier Tracking
+      title: Real-World Point Tracking with Verifier-Guided Pseudo-Labeling
+      authors: [Görkay Aydemir, Fatma Güney, Weidi Xie]
+      venue: CVPR 2026
+      year: 2026
+      topics: [tracking]
+      links: [{label: Paper, url: https://arxiv.org/abs/2603.12217}]
+    added_as: verifier-tracking
+  - kind: new
+    status: added
+    scholar:
+      title: "Track-On2: Enhancing online point tracking with memory"
+      authors: G Aydemir, W Xie, F Güney
+      venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+      year: 2026
+    suggested:
+      id: track-on2
+      short: Track-On2
+      title: "Track-On2: Enhancing Online Point Tracking with Memory"
+      authors: [Görkay Aydemir, Weidi Xie, Fatma Güney]
+      venue: TPAMI 2026
+      year: 2026
+      topics: [tracking]
+      links: [{label: Paper, url: https://arxiv.org/abs/2509.19115}]
+    added_as: track-on2
+  - kind: new
+    status: added
+    scholar:
+      title: "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow"
+      authors: S Safadoust, F Tosi, M Poggi, F Güney
+      venue: arXiv preprint arXiv:2603.28759
+      year: 2026
+    note: "Scholar also has an older duplicate titled “FlowIt: Global Matching for Optical Flow with Confidence-Guided Refinement” (same arXiv id). The group posted a FlowIt reel on Instagram."
+    suggested:
+      id: flowit
+      short: FlowIt
+      title: "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow"
+      authors: [Sadra Safadoust, Fabio Tosi, Matteo Poggi, Fatma Güney]
+      venue: Preprint
+      year: 2026
+      section: preprint
+      topics: [flow]
+      links: [{label: Paper, url: https://arxiv.org/abs/2603.28759}, {label: Project Page, url: https://kuis-ai.github.io/FlowIt/}]
+    added_as: flowit
+  - kind: new
+    status: added
+    scholar:
+      title: "WarpRF: Multi-View Consistency for Training-Free Uncertainty Quantification and Applications in Radiance Fields"
+      authors: S Safadoust, F Tosi, F Güney, M Poggi
+      venue: 2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+      year: 2026
+    note: Already announced in News as a preprint; now published at WACV 2026.
+    suggested:
+      id: warprf
+      short: WarpRF
+      title: "WarpRF: Multi-View Consistency for Training-Free Uncertainty Quantification and Applications in Radiance Fields"
+      authors: [Sadra Safadoust, Fabio Tosi, Fatma Güney, Matteo Poggi]
+      venue: WACV 2026
+      year: 2026
+      topics: [depth3d]
+      links: [{label: Paper, url: https://arxiv.org/abs/2506.22433}, {label: Project Page, url: https://kuis-ai.github.io/WarpRF/}]
+    added_as: warprf
+  - kind: new
+    status: added
+    scholar:
+      title: "Test-time correction: An online 3d detection system via visual prompting"
+      authors: H Zhang, Z Yang, Y Sun, L Chen, F Xia, F Güney, H Li
+      venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+      year: 2025
+    note: Author list from Scholar (the arXiv version does not list F Xia).
+    suggested:
+      id: test-time-correction
+      short: Test-time Correction
+      title: "Test-time Correction: An Online 3D Detection System via Visual Prompting"
+      authors: [Hanxue Zhang, Zetong Yang, Yanan Sun, Li Chen, F. Xia, Fatma Güney, Hongyang Li]
+      venue: TPAMI 2025
+      year: 2025
+      topics: [driving]
+      links: [{label: Paper, url: https://arxiv.org/abs/2412.07768}]
+    added_as: test-time-correction
+  - kind: new
+    status: added
+    scholar:
+      title: "Mapping like a skeptic: Probabilistic bev projection for online hd mapping"
+      authors: F Erdoğan, MR Barın, F Güney
+      venue: arXiv preprint arXiv:2508.21689
+      year: 2025
+    note: "arXiv comment: BMVC 2025. The group's Instagram shows the poster at BMVC in Sheffield."
+    suggested:
+      id: mapping-skeptic
+      short: Mapping like a Skeptic
+      title: "Mapping like a Skeptic: Probabilistic BEV Projection for Online HD Mapping"
+      authors: [Fatih Erdoğan, Merve Rabia Barın, Fatma Güney]
+      venue: BMVC 2025
+      year: 2025
+      topics: [driving, segmentation]
+      links: [{label: Paper, url: https://arxiv.org/abs/2508.21689}, {label: Code, url: https://github.com/Fatih-Erdogan/mapping-like-skeptic}]
+    added_as: mapping-skeptic
+  - kind: new
+    status: added
+    scholar:
+      title: Zero-Shot Neural Architecture Search for Efficient Deep Stereo Matching
+      authors: A Mingozzi, S Mattoccia, M Poggi, F Güney
+      venue: International Conference on Image Analysis and Processing, 17-28
+      year: 2025
+    note: No arXiv version found; add a paper link by hand.
+    suggested:
+      id: zero-shot-nas-stereo
+      short: Zero-Shot NAS Stereo
+      title: Zero-Shot Neural Architecture Search for Efficient Deep Stereo Matching
+      authors: [A. Mingozzi, Stefano Mattoccia, Matteo Poggi, Fatma Güney]
+      venue: ICIAP 2025
+      year: 2025
+      topics: [depth3d]
+      links: []
+    added_as: zero-shot-nas-stereo
+  - kind: new
+    status: added
+    scholar:
+      title: Segment-level road obstacle detection using visual foundation model priors and likelihood ratios
+      authors: Y Shoeb, N Nayal, A Nowzad, F Güney, H Gottschalk
+      venue: arXiv preprint arXiv:2412.05707
+      year: 2024
+    note: "arXiv comment: to be published in VISAPP 2025."
+    suggested:
+      id: segment-level-obstacles
+      short: Segment-level Obstacles
+      title: Segment-Level Road Obstacle Detection Using Visual Foundation Model Priors and Likelihood Ratios
+      authors: [Youssef Shoeb, Nazir Nayal, Azarm Nowzad, Fatma Güney, Hanno Gottschalk]
+      venue: VISAPP 2025
+      year: 2025
+      topics: [segmentation, driving]
+      links: [{label: Paper, url: https://arxiv.org/abs/2412.05707}]
+    added_as: segment-level-obstacles
+  - kind: new
+    status: added
+    scholar:
+      title: Optimizing gnn-based multiple object tracking on a graphcore ipu
+      authors: MO Acar, F Güney, D Unat
+      venue: International Conference on High Performance Computing, 141-153
+      year: 2023
+    note: Scholar also has a truncated duplicate (“Optimizing GNN-Based Multiple Object”, ISC High Performance 2024).
+    suggested:
+      id: gnn-mot-ipu
+      short: GNN MOT on IPU
+      title: Optimizing GNN-Based Multiple Object Tracking on a Graphcore IPU
+      authors: [M. O. Acar, Fatma Güney, Didem Unat]
+      venue: ISC High Performance 2023
+      year: 2023
+      topics: [tracking]
+      links: []
+    added_as: gnn-mot-ipu
+  - kind: new
+    status: added
+    scholar:
+      title: "Frustum fusion: Pseudo-lidar and lidar fusion for 3d detection"
+      authors: F Negahbani, OB Töre, F Güney, B Akgun
+      venue: arXiv preprint arXiv:2111.04780
+      year: 2021
+    suggested:
+      id: frustum-fusion
+      short: Frustum Fusion
+      title: "Frustum Fusion: Pseudo-LiDAR and LiDAR Fusion for 3D Detection"
+      authors: [Farzin Negahbani, Onur Berk Töre, Fatma Güney, Barış Akgün]
+      venue: Preprint
+      year: 2021
+      section: preprint
+      topics: [driving, depth3d]
+      links: [{label: Paper, url: https://arxiv.org/abs/2111.04780}]
+    added_as: frustum-fusion
+  - kind: new
+    status: added
+    scholar:
+      title: "“what is optical flow for?”: Workshop results and summary"
+      authors: F Güney, L Sevilla-Lara, D Sun, J Wulff
+      venue: European Conference on Computer Vision, 731-739
+      year: 2018
+    note: ECCV 2018 workshop summary. No link captured.
+    suggested:
+      id: what-is-flow-for
+      short: What is Optical Flow For?
+      section: workshop
+      title: "“What is Optical Flow For?”: Workshop Results and Summary"
+      authors: [Fatma Güney, Laura Sevilla-Lara, Deqing Sun, Jonas Wulff]
+      venue: ECCV 2018 Workshops
+      year: 2018
+      topics: [flow]
+      links: []
+    added_as: what-is-flow-for
+  - kind: new
+    status: dismissed
+    scholar:
+      title: Combining Features and Semantics for Low-level Computer Vision
+      authors: F Güney
+      venue: Dissertation, Tübingen, Universität Tübingen, 2017
+      year: 2018
+    note: PhD thesis. Decide whether the site should list it.
+    suggested:
+      id: phd-thesis
+      short: PhD thesis
+      title: Combining Features and Semantics for Low-level Computer Vision
+      authors: [Fatma Güney]
+      venue: PhD thesis, University of Tübingen
+      year: 2017
+      topics: [flow, depth3d]
+      links: []
+  - kind: new
+    status: dismissed
+    scholar:
+      title: Cross-pose facial expression recognition
+      authors: F Guney, NM Arar, M Fischer, HK Ekenel
+      venue: 10th IEEE International Conference and Workshops on Automatic Face and Gesture Recognition (FG)
+      year: 2013
+    note: Pre-PhD work outside the group's current topics; probably dismiss.
+    suggested:
+      id: cross-pose-fer
+      short: Cross-pose FER
+      title: Cross-Pose Facial Expression Recognition
+      authors: [Fatma Güney, Nuri Murat Arar, Mika Fischer, Hazım Kemal Ekenel]
+      venue: FG 2013
+      year: 2013
+      topics: []
+      links: []
+  - kind: update
+    status: added
+    target: depthpp
+    scholar:
+      title: "DepthP+ P: Metric Accurate Monocular Depth Estimation using Planar and Parallax"
+      authors: S Safadoust, F Guney
+      venue: Journal of Soft Computing and Artificial Intelligence 6 (2), 20-29
+      year: 2023
+    note: Listed as a preprint on the site; Scholar shows a 2023 journal version.
+    changes:
+      venue: Journal of Soft Computing and Artificial Intelligence
+      year: 2023
+      section: main

@@ -1,0 +1,128 @@
+# News, newest first. To add an item, paste a new block at the TOP of `items`.
+#
+#   date:   "YYYY-MM" or "YYYY". Exact dates are not on the original site; when
+#           a date is guessed, set `approx: true` and it is shown as "c. 2021".
+#   text:   one sentence. Links use [text](url), bold uses **text**.
+#   lang:   en (default) or tr
+#
+# The newest `home_count` English items appear on the home page and at the top
+# of the News page. Everything else goes in the archive, grouped by year.
+
+home_count: 5
+latest_count: 10
+items:
+  - date: "2025"
+    text: "Our work with [Shadi](https://shadihamdan.com/), in collaboration with [OpenDriveLab](https://opendrivelab.com/), is accepted at ICCV25! Check out “[ETA: Efficiency through Thinking Ahead, A Dual Approach to Self-Driving with Large Models](https://github.com/OpenDriveLab/ETA)”."
+  - date: 2025-06
+    text: "New preprint from [Sadra](https://sadrasafa.github.io/), in collaboration with [Matteo](https://mattpoggi.github.io/) and [Fabio](https://fabiotosi92.github.io/): “[WarpRF: Multi-View Consistency for Training-Free Uncertainty Quantification and Applications in Radiance Fields](https://arxiv.org/abs/2506.22433)”."
+  - date: "2025"
+    approx: true
+    text: "[Görkay](https://gorkaydemir.github.io/) received the Academic Excellence Award 🏆!"
+  - date: 2025-06
+    text: I gave a talk at “[Embodied Intelligence for Autonomous Systems on the Horizon](https://opendrivelab.com/cvpr2025/workshop/)” workshop at CVPR25, [check it out on YouTube](https://www.youtube.com/watch?v=HpnkBcwvsRU&feature=youtu.be)!
+  - date: 2025-06
+    text: I gave a talk at the [Workshop on Pixel-level Vision Foundation Models](https://sites.google.com/view/pixfoundation) at CVPR25.
+  - date: 2025-06
+    text: We organized the [Workshop on Uncertainty Quantification for Computer Vision](https://uncertainty-cv.github.io/2025/) at CVPR25.
+  - date: "2025"
+    approx: true
+    text: Our work with [Nazir](https://nazirnayal.xyz/) and [Youssef](https://youssefshoeb.github.io/), titled “[A Likelihood Ratio-Based Approach to Segmenting Unknown Objects](https://arxiv.org/abs/2409.06424)”, has been finally accepted at IJCV!
+  - date: 2025-04
+    text: We presented our work [Track On](https://github.com/gorkaydemir/track_on) at ICLR in Singapore with [Görkay](https://gorkaydemir.github.io/)!
+  - date: "2025"
+    approx: true
+    text: Our EuroHPC JU proposal was accepted! We will continue using the supercomputer Leonardo for another year.
+  - date: 2024-12
+    text: Mısra presented our award candidate work [Odd-One-Out (O1O)](https://kuis-ai.github.io/O1O/) at ACCV24 in Hanoi, Vietnam!
+  - date: "2025"
+    approx: true
+    lang: tr
+    text: "[Didem Unat](https://parcorelab.ku.edu.tr/) Hoca ile Emin Çapa’nın kanalına konuk olduk: “[Süper Bilgisayarlar, Yapay Zeka I Konunun Uzmanları Geleceğimizi Anlatıyor](https://www.youtube.com/live/JZz_8EEXo_8)”."
+  - date: "2024"
+    approx: true
+    text: "[Sadra](https://sadrasafa.github.io/) has been awarded the **KU Presidential Fellowship**, a prestigious fellowship awarded to “*students who have consistently demonstrated exceptional achievements during their time at Koç University*.”"
+  - date: "2024"
+    approx: true
+    text: I gave a talk titled “Improving Depth and Temporal Continuity” at the University of Edinburgh!
+  - date: 2024-11
+    text: We presented “[Self-Evolving Depth-Supervised 3D Gaussian Splatting from Rendered Stereo Pairs](https://kuis-ai.github.io/StereoGS/)” with [Sadra](https://sadrasafa.github.io/) at BMVC in Glasgow! **We received the best poster award 🏆**
+  - date: "2024"
+    text: "Mısra’s paper “[O1O: Grouping of Known Classes to Identify Unknown Objects as Odd-One-Out](https://kuis-ai.github.io/O1O/)” is **nominated for the best paper award at ACCV.** Mısra presented it in Hanoi, Vietnam!"
+  - date: 2023-12
+    text: We presented “[Self-supervised Object-centric Learning for Videos](https://kuis-ai.github.io/solv/)” at NeurIPS in New Orleans!
+  - date: "2023"
+    approx: true
+    text: We welcome [Görkay](people.html) to the group!
+  - date: "2023"
+    approx: true
+    text: I’m extremely honored to announce that I’ve received an ERC starting grant with my project [ENSURE](ensure.html)!
+  - date: "2023"
+    text: We have 3 papers accepted at ICCV, 2023! Check our [Publications](research.html) page for preprints.
+  - date: 2022-10
+    text: "We presented “[StretchBEV: Stretching Future Instance Prediction Spatially and Temporally](https://kuis-ai.github.io/stretchbev/)” at ECCV, 2022 in Tel Aviv!"
+  - date: "2022"
+    approx: true
+    text: "We welcome three new students to the group: Welcome [Volkan, Merve Rabia, and Shadi](people.html)!"
+  - date: "2021"
+    text: "We have a new paper at ICCV, 2021: “[SLAMP: Stochastic Latent Appearance and Motion Prediction](https://kuis-ai.github.io/slamp/)”."
+  - date: "2021"
+    text: I’ve received an outstanding reviewer award at ICCV, 2021!
+  - date: "2021"
+    approx: true
+    text: It was super fun to teach high school students about AI at the KUIS AI summer camp!
+  - date: "2021"
+    text: We’ve organized an AMA on reviewing together with Torsten Sattler at the [PAISS, 2021](https://project.inria.fr/paiss/) summer school.
+  - date: "2021"
+    approx: true
+    text: I gave two talks at the [METU ImageLab](https://image.ceng.metu.edu.tr/) and at the [Max Planck ETH Center for Learning Systems (CLS).](https://learning-systems.org/)
+  - date: 2021-06
+    text: I gave a talk at the [Women in Computer Vision Workshop](https://www.wicv.org/) at CVPR, 2021.
+  - date: "2021"
+    text: I’m teaching [Computer Vision for Autonomous Driving](teaching-cvad.html) with a new fancy code “COMP423/523” for the second time this semester, it’s even more fun than the first time!
+  - date: 2021-03
+    text: I’ll be giving a talk at the [Women in Data Science Conference 2021](https://widsist.sabanciuniv.edu/) on March, 7th. You can register for the online event (free of charge) using the link.
+  - date: "2020"
+    approx: true
+    text: "I’m extremely happy and honored to announce that I’ve been awarded the **Newton Advanced Fellowship** by the British Royal Society! In collaboration with [João Henriques](https://www.robots.ox.ac.uk/~joao/) from [VGG (University of Oxford)](https://www.robots.ox.ac.uk/~vgg/) and [Luca Bertinetto](https://www.robots.ox.ac.uk/~luca/) from [Five (Oxford)](https://www.five.ai/)! We’re looking for highly motivated students to work on our project called “*The Road Less Travelled: One-Shot Learning of Rare Events in Autonomous Driving*”, check out the [Positions](join.html) page for the details."
+  - date: "2020"
+    text: We organized [AI Labs Joint Program](https://inzva.com/ai/2020/ai-labs-joint-program) for 7 weeks at [inzva](https://inzva.com/) with the help of our amazing guides and the program coordinator!
+  - date: "2020"
+    approx: true
+    text: I was invited to [Chai Time Data Science](https://chaitimedatascience.com/) for an interview with [Sanyam Bhutani](https://twitter.com/bhutanisanyam1), it was super fun, [watch it on YouTube](https://youtu.be/gM1ZWhV6cF0)!
+  - date: "2020"
+    text: I gave a talk on Optical Flow at [Eastern European Computer Vision Conference (EECVC)](https://eecvc.com/) in Odesa, Ukraine (on zoom due to COVID19). You can [watch it on YouTube](https://youtu.be/jC3ESFq32TQ).
+  - date: "2020"
+    text: I’ll be giving a talk at [NASSMA](https://istanbul.nassma-ml.org/home) in Istanbul, which is a summer school on ML and AI in North Africa and the Middle East region. Please, consider applying! (canceled due to COVID19)
+  - date: 2020-06
+    text: I gave a talk to share my experiences as a reviewer at [CVPR 2020 tutorial on “How to write a good review?”](https://sites.google.com/view/making-reviews-great-again/) You can [watch it on YouTube](https://youtu.be/W1zPtTt43LI).
+  - date: "2019"
+    approx: true
+    text: I’m extremely happy and honored to announce that I’ve been awarded the **Marie Skłodowska-Curie Individual Fellowship** by the European Commission!
+  - date: "2019"
+    approx: true
+    text: "We welcome new members to our group: Çağan Selim Çoban and Sadra Safadoust as M.Sc. students."
+  - date: "2019"
+    approx: true
+    text: We offer [3 fully-funded Ph.D. fellowships](join.html) on video understanding for autonomous vision.
+  - date: "2019"
+    approx: true
+    text: I gave a talk at [Boğaziçi University](https://www.cmpe.boun.edu.tr/) and [Istanbul Technical University](http://www.cs.itu.edu.tr/).
+  - date: 2021-03
+    lang: tr
+    text: “[Veri Biliminde Kadınlar Konferansı 2021](https://widsist.sabanciuniv.edu/)” kapsamında “Otonom Sürüşte Görme” adlı bir konuşma yaptım. [YouTube’da izleyebilirsiniz](https://youtu.be/_aiZzi1zo0o?t=17115).
+  - date: "2021"
+    approx: true
+    lang: tr
+    text: "[Veri Tezgahı Podcast](https://twitter.com/veritezgahi)‘inde Tarık Keleştemur ve Salih Gündoğdu ile keyifli bir sohbet gerçekleştirdik. Çeşitli platformlarda dinlemek icin [tıklayın](https://anchor.fm/veri-tezgahi/episodes/10-Fatma-Gney-Bilgisayar-Grs---Optik-Ak-ve-Aktivite-Alglama-eo3e67)."
+  - date: "2020"
+    approx: true
+    lang: tr
+    text: “Expert Talks in AI” kapsamında, Merve Noyan ile keyifli bir sohbet gerçekleştirdik. [YouTube’da izleyebilirsiniz](https://youtu.be/6K-EfYoD3Iw).
+  - date: "2020"
+    lang: tr
+    text: "[Bilim Akademisi Yapay Öğrenme Yaz Okulu 2020](https://yazokulu.bilimakademisi.org/yapayogrenme/2020/)‘de “Güncel Hareket Tahmini Yöntemleri” adlı bir konuşma yaptım. [YouTube’da izleyebilirsiniz](https://youtu.be/tRX3q3wtwAo)."
+  - date: "2019"
+    approx: true
+    date_label: 27 Aralık
+    lang: tr
+    text: "[Tübitak Bilim Söyleşileri](https://bilimsoylesileri.tubitak.gov.tr/tr) kapsamında, 27 Aralık, 10:30’da Çanakkale – Gelibolu Anadolu Lisesi’nde “İnsansız Araçlar için Çevre Algısı” adlı bir konuşma yaptım."

@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="card.css"><style>
+.g { position: absolute; inset: -60px; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: 10px; animation: zoomOut 4s cubic-bezier(.2,.7,.2,1) both; }
+.g video { width: 100%; height: 100%; object-fit: cover; border-radius: 3px; opacity: 0; animation: fade .3s both; }
+.cap { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); background: #0d0d10; padding: 34px 50px; border-radius: 6px; text-align: center; animation: fade .4s 1.2s both; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+.cap b { color: #fff; display: block; font-size: 84px; letter-spacing: -.02em; line-height: 1; }
+.cap .mono { color: #8d84ff; margin-top: 14px; }
+</style></head><body class="scan"><div class="g" id="g"></div>
+<div class="cap"><b>Research is the visual identity</b><div class="mono">9 loops · 27 papers · zero frameworks</div></div>
+<script>const v=['track-on','solv','rba','monodepthseg','stretchbev','adapt','fomo-pt','slamp','ftgn','hero-depth','solv','track-on'];
+v.forEach((n,i)=>{const e=document.createElement('video');Object.assign(e,{src:'../assets/media/'+n+'.mp4',muted:true,loop:true,autoplay:true,playsInline:true});e.style.animationDelay=(i*70)+'ms';g.appendChild(e)})</script></body></html>

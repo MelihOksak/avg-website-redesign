@@ -1,0 +1,74 @@
+# Papers from before 2021, removed from the website on 2026-12-12 (the Research page starts at 2021).
+# Kept here so nothing is lost. To show one again, move its block back into publications.yaml.
+
+- id: what-is-flow-for
+  short: What is Optical Flow For?
+  section: workshop
+  title: "“What is Optical Flow For?”: Workshop Results and Summary"
+  authors: [Fatma Güney, Laura Sevilla-Lara, Deqing Sun, Jonas Wulff]
+  venue: ECCV 2018 Workshops
+  year: 2018
+  topics: [flow]
+
+- id: back2future
+  short: Back2Future
+  title: Unsupervised Learning of Multi-Frame Optical Flow with Occlusions
+  authors: [Joel Janai, Fatma Güney, Anurag Ranjan, Michael J. Black, Andreas Geiger]
+  venue: ECCV 2018
+  year: 2018
+  topics: [flow]
+  links: [{label: Paper, url: http://www.cvlibs.net/publications/Janai2018ECCV.pdf}, {label: Supplementary Material, url: http://www.cvlibs.net/publications/Janai2018ECCV_supplementary.pdf}, {label: Video, url: http://www.youtube.com/watch?v=z7TZsAFDMMk&vq=hd1080&autoplay=1}, {label: Code, url: https://github.com/JJanai/back2future}]
+
+- id: flow-action
+  short: Flow & Action
+  title: On the Integration of Optical Flow and Action Recognition
+  authors: [Laura Sevilla-Lara, Yiyi Liao, Fatma Güney, Varun Jampani, Andreas Geiger, Michael J. Black]
+  venue: GCPR 2018
+  year: 2018
+  topics: [flow]
+  links: [{label: Paper, url: http://www.cvlibs.net/publications/Sevilla-Lara2018GCPR.pdf}]
+
+- id: slow-flow
+  short: Slow Flow
+  title: "Slow Flow: Exploiting High-Speed Cameras for Accurate and Diverse Optical Flow Reference Data"
+  authors: [Joel Janai, Fatma Güney, Jonas Wulff, Michael J. Black, Andreas Geiger]
+  venue: CVPR 2017
+  year: 2017
+  topics: [flow]
+  links: [{label: Paper, url: http://www.cvlibs.net/publications/Janai2017CVPR.pdf}, {label: Supplementary Material, url: http://www.cvlibs.net/publications/Janai2017CVPR_supplementary.pdf}, {label: Video, url: http://www.youtube.com/watch?v=q_6JVM39hNw&vq=hd1080&autoplay=1}, {label: Project Page, url: http://www.cvlibs.net/projects/slow_flow}]
+
+- id: av-survey
+  short: AV Survey
+  title: "Computer Vision for Autonomous Vehicles: Problems, Datasets and State-of the-Art"
+  authors: [Joel Janai, Fatma Güney, Aseem Behl, Andreas Geiger]
+  venue: Book
+  year: 2017
+  topics: [driving]
+  links: [{label: Book, url: https://arxiv.org/abs/1704.05519}, {label: Project Page, url: http://www.cvlibs.net/projects/autonomous_vision_survey/}]
+
+- id: deep-discrete-flow
+  short: Deep Discrete Flow
+  title: Deep Discrete Flow
+  authors: [Fatma Güney, Andreas Geiger]
+  venue: ACCV 2016
+  year: 2016
+  topics: [flow]
+  links: [{label: Paper, url: http://www.cvlibs.net/publications/Guney2016ACCV.pdf}, {label: Supplementary Material, url: http://www.cvlibs.net/publications/Guney2016ACCV_supplementary.pdf}, {label: Poster, url: http://www.cvlibs.net/publications/Guney2016ACCV_poster.pdf}]
+
+- id: object-similarity
+  short: Object Similarity
+  title: Exploiting Object Similarity in 3D Reconstruction
+  authors: [Chen Zhou, Fatma Güney, Yizhou Wang, Andreas Geiger]
+  venue: ICCV 2015
+  year: 2015
+  topics: [depth3d]
+  links: [{label: Paper, url: http://www.cvlibs.net/publications/Zhou2015ICCV.pdf}, {label: Supplementary Material, url: http://www.cvlibs.net/publications/Zhou2015ICCV_supplementary.pdf}, {label: Video, url: http://www.youtube.com/watch?v=OnaV5CFhGWs&vq=hd1080&autoplay=1}, {label: Project Page, url: http://www.cvlibs.net/projects/similarity_reconstruction}]
+
+- id: displets
+  short: Displets
+  title: "Displets: Resolving Stereo Ambiguities using Object Knowledge"
+  authors: [Fatma Güney, Andreas Geiger]
+  venue: CVPR 2015
+  year: 2015
+  topics: [depth3d]
+  links: [{label: Paper, url: http://www.cvlibs.net/publications/Guney2015CVPR.pdf}, {label: Extended Abstract, url: http://www.cvlibs.net/publications/Guney2015CVPR_abstract.pdf}, {label: Supplementary Material, url: http://www.cvlibs.net/publications/Guney2015CVPR_supplementary.pdf}, {label: Slides, url: http://www.cvlibs.net/publications/Guney2015CVPR_slides.pdf}, {label: Poster, url: http://www.cvlibs.net/publications/Guney2015CVPR_poster.pdf}, {label: Video 1, url: http://www.youtube.com/watch?v=19JXFXIj0EM&vq=hd1080&autoplay=1}, {label: Video 2, url: http://www.youtube.com/watch?v=2WMcS7YYZ1k&vq=hd1080&autoplay=1}, {label: Video 3, url: http://www.youtube.com/watch?v=O2rADk19a84&vq=hd1080&autoplay=1}, {label: Project Page, url: http://www.cvlibs.net/projects/displets}]

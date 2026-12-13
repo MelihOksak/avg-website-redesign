@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+dist/
+.netlify/
+.DS_Store
+
+# admin tool backups (local history of every save)
+data/.history/
+
+# originals and third-party downloads stay local
+assets/media/raw/
+research/*
+!research/raw/
+research/raw/*
+!research/raw/md-*.md
+video/clips/
+video/*.mp4
+
+# group photo: kept out of the public repo until everyone in it has agreed
+assets/media/group-photo*.webp

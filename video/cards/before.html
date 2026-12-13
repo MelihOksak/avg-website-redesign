@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="card.css"><style>
+body { background: #fff; }
+.shot { position: absolute; inset: 0; background: url(old.jpg) top left / 2200px auto no-repeat; filter: grayscale(.4) contrast(1.1); animation: zoomOut 3.5s ease-out both; transform-origin: 20% 10%; }
+.tag { position: absolute; left: 80px; bottom: 80px; background: #0d0d10; color: #fff; padding: 22px 30px 24px; border-radius: 4px; animation: fade .4s .3s both; }
+.tag .big { font-size: 64px; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.tag .mono { color: #ff6b6b; margin-top: 12px; font-size: 20px; }
+.noise { position: absolute; inset: 0; animation: glitch .25s steps(2) infinite; mix-blend-mode: multiply; background: repeating-linear-gradient(0deg, rgba(0,0,0,.05) 0 2px, transparent 2px 5px); }
+</style></head><body><div class="shot"></div><div class="noise"></div>
+<div class="tag"><div class="big">Before</div><div class="mono">The current site renders without its stylesheet</div></div></body></html>

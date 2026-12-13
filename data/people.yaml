@@ -1,0 +1,74 @@
+# People. Photos go in assets/media/people/<file> and are referenced by file name.
+# Leave `photo` out to show a gray "photo" placeholder.
+# `aliases` lists other spellings used in author lists, so that names get
+# highlighted on the Research page.
+
+# Group photo at the top of the People page (files in assets/media/, shown at 16:9).
+group_photo:
+  src: group-photo.webp
+  small: group-photo-800.webp
+  alt: Group members around a table at a group dinner
+pi:
+  name: Fatma Güney
+  title: Asst. Prof., Dept. of Computer Engineering, Koç University
+  email: fguney@ku.edu.tr
+  links:
+    - label: Email
+      url: mailto:fguney@ku.edu.tr
+    - label: X
+      url: https://x.com/ftm_guney
+  bio:
+    - Asst. Prof. at the [Dept. of Computer Engineering](https://eng.ku.edu.tr/en/academics/computer-engineering/) at [Koç University](https://www.ku.edu.tr/) in Istanbul.
+    - Previously, I was a postdoctoral researcher in the [Visual Geometry Group (VGG)](https://www.robots.ox.ac.uk/~vgg/) at the University of Oxford, working with [Andrea Vedaldi](http://www.robots.ox.ac.uk/~vedaldi/) and [Andrew Zisserman](http://www.robots.ox.ac.uk/~az/). I completed my Ph.D. at the [Max Planck Institute for Intelligent Systems](https://ps.is.tuebingen.mpg.de/), under the supervision of [Andreas Geiger](https://avg.is.tuebingen.mpg.de/person/ageiger).
+    - My research focuses on computer vision for autonomous driving. In recent years, I’ve published work on topics such as 3D Gaussian Splatting, point tracking, and end-to-end learning of autonomous driving.
+students:
+  heading: Members
+  members:
+    - name: Sadra Safadoust
+      links: [{label: Website, url: https://sadrasafa.github.io/}, {label: Scholar, url: https://scholar.google.com/citations?user=qcr-r1cAAAAJ&hl=en}]
+      role: Ph.D. Student
+    - name: Eray Çakar
+      role: Ph.D. Student
+    - name: Bora Kemal Dursun
+      role: Ph.D. Student
+    - name: Eren Gökmenler
+      role: M.Sc. Student
+    - name: Sertaç Derya
+      role: M.Sc. Student
+    - name: Melih Okşak
+      role: M.Sc. Student
+    - name: Pouya Shamsiri
+      role: M.Sc. Student
+    - name: Oğuzhan Genç
+      role: M.Sc. Student
+    - name: Barış Cem Bakay
+      role: Undergraduate Student
+alumni:
+  heading: Alumni
+  members:
+    - name: Onur Altay Topaloğlu
+    - name: Berk Ulutaş
+    - name: Mustafa Yılmaz
+    - name: Merve Rabia Barın
+      links: [{label: Scholar, url: https://scholar.google.com/citations?user=yo8OK3EAAAAJ&hl=en}]
+    - name: Shadi Hamdan
+      links: [{label: Website, url: https://shadihamdan.com/}, {label: Scholar, url: https://scholar.google.com/citations?user=I6bAD78AAAAJ&hl=en}]
+    - name: Görkay Aydemir
+      now: now at VGG, Oxford
+      links: [{label: Website, url: https://gorkaydemir.github.io/}, {label: Scholar, url: https://scholar.google.com/citations?user=AtT2D54AAAAJ&hl=en}]
+    - name: Nazir Nayal
+      now: now at MPI for Informatics
+    - name: Mısra Yavuz
+      now: now at Codeway
+    - name: Çağan Selim Çoban
+      now: first at Qualcomm, now at NVIDIA
+    - name: A. Kaan Akan
+      now: now at Codeway
+      aliases: [Adil Kaan Akan]
+    - name: Taher Anjary
+      now: now at Trendyol
+    - name: Volkan Aydingül
+      now: now at Codeway
+    - name: Ege Onat Özsüer
+      now: now at Codeway
+    - name: Ozan Özak

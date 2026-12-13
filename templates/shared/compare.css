@@ -1,0 +1,16 @@
+.compare { background: #fafafb; }
+.cmp-head { padding-top: var(--s7); max-width: 1500px; }
+.cmp-title { font-size: clamp(40px, 6vw, 72px); margin-top: var(--s3); }
+.cmp-lede { max-width: 62ch; margin-top: var(--s4); }
+.cmp-controls { display: flex; flex-wrap: wrap; gap: var(--s5); margin-top: var(--s5); }
+.cmp-controls label { font: 400 12.5px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); display: flex; align-items: center; gap: var(--s2); }
+.cmp-controls select { font: 400 15px var(--sans); color: var(--ink); padding: 6px 8px; border: 1px solid var(--rule); border-radius: 3px; background: #fff; }
+.cmp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); max-width: 1500px; margin: var(--s6) auto 0; padding-inline: var(--gutter); }
+.cmp-name { font-size: 21px; font-weight: 600; }
+.cmp-blurb { font-size: 15px; min-height: 3em; margin: 4px 0 var(--s3); }
+.cmp-frame { position: relative; overflow: hidden; background: #fff; border: 1px solid var(--rule); border-radius: 6px; height: 72vh; }
+.cmp-frame iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; background: #fff; }
+.cmp-frame.is-mobile { display: flex; justify-content: center; background: #f0f0f3; }
+.cmp-grid .link-row { margin-top: var(--s3); }
+.cmp-foot { padding-block: var(--s6); max-width: 1500px; }
+@media (max-width: 900px) { .cmp-grid { grid-template-columns: 1fr; } .cmp-frame { height: 80vh; } }
