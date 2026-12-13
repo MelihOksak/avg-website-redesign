@@ -1,4 +1,9 @@
-# Only the built site (dist/) is published. The admin tool, data/, research/ and
-# media originals stay on this machine. Deploy a fresh build with:  npm run deploy
+# Netlify builds the public demo from this repo on every push to main.
+# Only the built site (dist/) is published; the admin tool, data history and
+# media originals are never part of it.
 [build]
+  command = "PUBLIC_BUILD=1 node build.mjs && node scripts/check-inventory.mjs"
   publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
