@@ -3,7 +3,7 @@
 This is a data-driven redesign of https://mysite.ku.edu.tr/fguney/ in three variants. **It is unofficial** and not the group's or Koç University's website. Content and research media belong to the group and the papers' authors (see `TODO-media.md`).
 
 - Live demo: https://avg-ku-redesign-demo.netlify.app (Netlify rebuilds and deploys it on every push to `main`, see *Public demo* below)
-- Not in the repo: media originals (`assets/media/raw/`), downloaded research material, the showcase video and the group photo. A fresh clone builds and runs fine; the People page then shows a placeholder instead of the group photo, and `npm run media` needs the originals.
+- Not in the repo: media originals (`assets/media/raw/`), downloaded research material, and the showcase video. A fresh clone builds and runs fine; `npm run media` needs the originals.
 
 ## Run it
 ```bash
@@ -110,7 +110,7 @@ Typical flow: edit in the admin tool, then
 
     git add data assets && git commit -m "Update people" && git push
 
-Files that are not in the repo (see `.gitignore`, e.g. the group photo) are not on the live site either.
+Files that are not in the repo (see `.gitignore`) are not on the live site either.
 `npm run deploy` still uploads a local build directly, but the next push overwrites it.
 
 Security: `netlify/_headers` (copied into `dist/`) sets a strict Content-Security-Policy (no third-party

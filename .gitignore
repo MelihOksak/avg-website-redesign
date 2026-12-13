@@ -16,5 +16,3 @@ research/raw/*
 video/clips/
 video/*.mp4
 
-# group photo: kept out of the public repo until everyone in it has agreed
-assets/media/group-photo*.webp

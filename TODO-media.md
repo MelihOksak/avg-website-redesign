@@ -51,7 +51,7 @@ The current site has portraits of Fatma Güney and the five graduate students, b
 |---|---|
 | PI portrait | `assets/media/people/fatma-guney.webp`, square, ≥480 px |
 | Students (5) | Sadra Safadoust, Görkay Aydemir, Merve Rabia Barın, Shadi Hamdan, Eray Çakar: square, ≥480 px |
-| People page: group photo | **Done (2026-12-13):** supplied by the user as `assets/group-photo.jpeg`; original moved to `assets/media/raw/`, shown as `assets/media/group-photo.webp` (+ `-800`), cropped to 16:9, metadata stripped. Everyone in it should be OK with it being online before the next public deploy |
+| People page: group photo | **Done (2026-12-13):** supplied by the user as `assets/group-photo.jpeg`; original moved to `assets/media/raw/`, shown as `assets/media/group-photo.webp` (+ `-800`), cropped to 16:9, metadata stripped. Published 2026-12-13 after the user confirmed everyone in it agreed |
 | Join us: lab/event photo | 16:9 |
 | ENSURE: ERC/EU emblem | official emblem plus acknowledgement text |
 
